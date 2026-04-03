@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI - Powered Support Ticket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class= "container">
+
+        <!-- INPUT SECTION -->
+        <div class= "searchBox">
+            <input 
+                type="text" 
+                id="message"
+                placeholder="Describe your issue (e.g., Payment failed and it's urgent)"
+            >
+            <button onclick="analyze()">Submit</button>
+        </div>
+
+        <!-- RESULT -->
+        <div id="result"></div>
+
+        <!-- STATS -->
+        <h2>Stats</h2>
+        <div id="stats"></div>
+
+        <!-- FILTER BUTTONS -->
+        <div class = "filters">
+            <button onclick="loadTickets('all')">All</button>
+            <button onclick="loadTickets('P1')">P1</button>
+            <button onclick="loadTickets('urgent')">Urgent</button>
+        </div>
+
+        <!-- TICKETS -->
+        <h2>All Tickets</h2>
+        <div id="ticketsList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
